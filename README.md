@@ -1,6 +1,12 @@
 # Manual-Firewall-Simulator
 A Manual Firewall Simulator made to teach people who are new to networking and Cybersecurity how internal firewalls work.
 
+# Disclaimer
+Although made with the purpose of being educational and purely accurate, some details may be wrong. Please do your own research outside of just using this repo.
+
+# AI Disclosure
+Unlike Shinko, no AI was used in this project. Copilot was used to write the Commit notes.
+
 # How to Use
 This simulator is just a demonstration on how the inner workings of a firewall would block or allow certain connections.
 
